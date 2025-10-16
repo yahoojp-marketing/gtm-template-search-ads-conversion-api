@@ -1,5 +1,5 @@
 homepage: "https://www.lycbiz.com/jp/service/yahoo-ads/"
 documentation: "https://github.com/yahoojp-marketing/search-ads-conversion-api-documents/blob/main/docs_ja/conversion-api-tag.md"
 versions:
-  - sha: 0000000000000000000000000000000000000000
+  - sha: 6035c7766480226a7751ff05d4f24a55b6a2cfff
     changeNotes: Initial release.
